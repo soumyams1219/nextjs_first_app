@@ -13,5 +13,5 @@ export default function LogoutPage() {
     router.push("/login");
   }, [dispatch, router]);
 
-  return <p className="text-center mt-10">Logging out...</p>;
+  return <p className="text-center mt-10">Logging out.</p>;
 }

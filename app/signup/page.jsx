@@ -27,15 +27,15 @@ export default function SignupPage(){
             <form onSubmit={handleSubmit}>
               <div className="mb-3">
                 <label className="form-label">Name</label>
-        <input placeholder="Name" className="form-control" onChange={(e) => setForm({ ...form, name: e.target.value })}/>
+        <input placeholder="Name" className="form-control" onChange={(e) => setForm({ ...form, name: e.target.value })} required/>
         </div>
         <div className="mb-3">
                 <label className="form-label">Email</label>
-        <input placeholder="Email" className="form-control" onChange={(e) => setForm({ ...form, email: e.target.value })}/>
+        <input placeholder="Email" className="form-control" onChange={(e) => setForm({ ...form, email: e.target.value })} required/>
         </div>
         <div className="mb-3">
                 <label className="form-label">Password</label>
-        <input placeholder="Password" className="form-control" type="password" onChange={(e) => setForm({ ...form, password: e.target.value })}/>
+        <input placeholder="Password" className="form-control" type="password" onChange={(e) => setForm({ ...form, password: e.target.value })} required/>
         </div>
               <button type="submit" className="btn btn-success w-100">
                 Signup
